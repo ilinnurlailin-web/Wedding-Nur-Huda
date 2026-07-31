@@ -1,0 +1,876 @@
+/* ===================================
+   RESET
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#090909;
+    color:#ffffff;
+    overflow-x:hidden;
+    line-height:1.7;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+    font-family:'Poppins',sans-serif;
+}
+
+section{
+    padding:90px 20px;
+}
+
+/* ===================================
+   LOADING
+=================================== */
+
+#loading{
+    position:fixed;
+    inset:0;
+    background:#000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:99999;
+}
+
+.loader{
+    width:70px;
+    height:70px;
+    border:5px solid rgba(255,255,255,.15);
+    border-top:5px solid #d4af37;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+
+    100%{
+        transform:rotate(360deg);
+    }
+
+}
+
+#loading h2{
+    margin-top:20px;
+    color:#d4af37;
+    font-family:'Great Vibes',cursive;
+    font-size:46px;
+}
+
+/* ===================================
+   COVER
+=================================== */
+
+#cover{
+    position:relative;
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.video-bg{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.55);
+}
+
+.cover-content{
+    position:relative;
+    z-index:10;
+    width:90%;
+    max-width:700px;
+}
+
+.cover-content p{
+    color:#d4af37;
+    letter-spacing:3px;
+    margin-bottom:10px;
+}
+
+.cover-content h1{
+    font-family:'Great Vibes',cursive;
+    font-size:72px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.cover-content h1 span{
+    display:block;
+    color:#d4af37;
+}
+
+.cover-content h3{
+    font-weight:400;
+    margin-bottom:35px;
+}
+
+.guest-box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:18px;
+    margin:30px auto;
+    max-width:320px;
+}
+
+.guest-box h2{
+    color:#d4af37;
+    margin-top:8px;
+}
+
+.cover-content button{
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:#d4af37;
+    color:#111;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.cover-content button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 35px rgba(212,175,55,.35);
+}
+
+/* ===================================
+   CONTENT
+=================================== */
+
+#content{
+    display:none;
+    animation:fade 1s ease;
+}
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===================================
+   OPENING
+=================================== */
+
+.opening{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.opening h2{
+    font-family:'Great Vibes',cursive;
+    color:#d4af37;
+    font-size:55px;
+    margin-bottom:25px;
+}
+
+.opening p{
+    color:#ddd;
+}
+
+/* ===================================
+   COUPLE
+=================================== */
+
+.couple{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:45px;
+    flex-wrap:wrap;
+}
+
+.person{
+    width:340px;
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(14px);
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+}
+
+.person img{
+    width:220px;
+    height:220px;
+    margin:auto;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #d4af37;
+}
+
+.person h2{
+    margin:20px 0 10px;
+    color:#d4af37;
+    font-family:'Great Vibes',cursive;
+    font-size:48px;
+}
+
+.person p{
+    color:#ccc;
+}
+
+.person h4{
+    margin-top:6px;
+    font-weight:500;
+}
+
+.love{
+    font-size:70px;
+    color:#d4af37;
+}
+/* ===================================
+   QUOTE
+=================================== */
+
+.quote{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.quote h2{
+    font-family:'Great Vibes',cursive;
+    font-size:58px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.quote p{
+    color:#ddd;
+    font-size:17px;
+    line-height:32px;
+}
+
+/* ===================================
+   COUNTDOWN
+=================================== */
+
+.countdown{
+    text-align:center;
+}
+
+.countdown h1{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:40px;
+}
+
+.timer{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.time-box{
+
+    width:120px;
+
+    height:120px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:22px;
+
+    backdrop-filter:blur(15px);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.4s;
+
+}
+
+.time-box:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 35px rgba(212,175,55,.25);
+
+}
+
+.time-box span{
+
+    font-size:38px;
+
+    font-weight:bold;
+
+    color:#d4af37;
+
+}
+
+.time-box small{
+
+    margin-top:8px;
+
+    color:#ddd;
+
+}
+
+/* ===================================
+   EVENT
+=================================== */
+
+.event{
+
+    text-align:center;
+
+}
+
+.event h1{
+
+    font-family:'Great Vibes',cursive;
+
+    color:#d4af37;
+
+    font-size:60px;
+
+    margin-bottom:40px;
+
+}
+
+.event-card{
+
+    max-width:600px;
+
+    margin:auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.05);
+
+    border-radius:25px;
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+}
+
+.event-card h2{
+
+    color:#d4af37;
+
+    margin-bottom:20px;
+
+}
+
+.event-card p{
+
+    margin:12px 0;
+
+    color:#ddd;
+
+    font-size:17px;
+
+}
+
+/* ===================================
+   LOVE STORY
+=================================== */
+
+.story{
+
+    text-align:center;
+
+}
+
+.story h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#d4af37;
+
+    margin-bottom:45px;
+
+}
+
+.story-card{
+
+    max-width:750px;
+
+    margin:30px auto;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    backdrop-filter:blur(15px);
+
+}
+
+.story-card h2{
+
+    color:#d4af37;
+
+    margin-bottom:15px;
+
+}
+
+.story-card p{
+
+    color:#ddd;
+
+    line-height:30px;
+
+}
+
+/* ===================================
+   GALLERY
+=================================== */
+
+.gallery{
+
+    text-align:center;
+
+}
+
+.gallery h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#d4af37;
+
+    margin-bottom:40px;
+
+}
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+.gallery-grid img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    border-radius:20px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+
+}
+/* ===================================
+   RSVP
+=================================== */
+
+.rsvp{
+    text-align:center;
+}
+
+.rsvp h1{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.rsvp p{
+    color:#ddd;
+    margin-bottom:35px;
+}
+
+#rsvpForm{
+    max-width:650px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+#rsvpForm input,
+#rsvpForm select,
+#rsvpForm textarea{
+
+    width:100%;
+    padding:18px;
+    border:none;
+    outline:none;
+    border-radius:18px;
+    background:rgba(255,255,255,.06);
+    color:#fff;
+    border:1px solid rgba(255,255,255,.1);
+    backdrop-filter:blur(10px);
+
+}
+
+#rsvpForm textarea{
+    min-height:150px;
+    resize:none;
+}
+
+#rsvpForm button{
+
+    padding:18px;
+    border:none;
+    border-radius:50px;
+    background:#d4af37;
+    color:#111;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+#rsvpForm button:hover{
+
+    transform:translateY(-5px);
+    box-shadow:0 15px 30px rgba(212,175,55,.3);
+
+}
+
+/* ===================================
+   WEDDING GIFT
+=================================== */
+
+.gift{
+
+    text-align:center;
+
+}
+
+.gift h1{
+
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:20px;
+
+}
+
+.gift p{
+
+    color:#ddd;
+
+}
+
+.gift-card{
+
+    max-width:420px;
+    margin:40px auto;
+    padding:35px;
+    border-radius:25px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+
+}
+
+.gift-card i{
+
+    font-size:60px;
+    color:#d4af37;
+    margin-bottom:20px;
+
+}
+
+.gift-card h2{
+
+    margin-bottom:15px;
+
+}
+
+.gift-card button{
+
+    margin-top:25px;
+    padding:14px 30px;
+    border:none;
+    border-radius:40px;
+    background:#d4af37;
+    color:#111;
+    font-weight:bold;
+
+}
+
+/* ===================================
+   CLOSING
+=================================== */
+
+.closing{
+
+    text-align:center;
+    background:#050505;
+
+}
+
+.closing img{
+
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:auto;
+    border:6px solid #d4af37;
+
+}
+
+.closing h2{
+
+    margin-top:30px;
+    font-family:'Great Vibes',cursive;
+    color:#d4af37;
+    font-size:60px;
+
+}
+
+.closing h1{
+
+    margin-top:25px;
+    font-family:'Great Vibes',cursive;
+    font-size:65px;
+
+}
+
+.closing span{
+
+    color:#d4af37;
+
+}
+
+.closing h3{
+
+    margin-top:15px;
+    font-weight:400;
+    color:#ddd;
+
+}
+
+.closing p{
+
+    max-width:800px;
+    margin:25px auto;
+    color:#ddd;
+    line-height:30px;
+
+}
+
+/* ===================================
+   BOTTOM NAVIGATION
+=================================== */
+
+.bottom-nav{
+
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    width:92%;
+    max-width:520px;
+
+    display:flex;
+    justify-content:space-around;
+
+    padding:14px;
+
+    border-radius:25px;
+
+    background:rgba(15,15,15,.8);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    z-index:9999;
+
+}
+
+.bottom-nav a{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    color:#ffffff;
+
+    font-size:13px;
+
+    transition:.3s;
+
+}
+
+.bottom-nav a i{
+
+    font-size:22px;
+    margin-bottom:6px;
+
+}
+
+.bottom-nav a:hover{
+
+    color:#d4af37;
+    transform:translateY(-5px);
+
+}
+
+/* ===================================
+   SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#d4af37;
+    border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#111;
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:768px){
+
+.cover-content h1{
+
+font-size:48px;
+
+}
+
+.person{
+
+width:100%;
+
+}
+
+.person img{
+
+width:180px;
+height:180px;
+
+}
+
+.quote h2,
+.event h1,
+.story h1,
+.gallery h1,
+.countdown h1,
+.rsvp h1,
+.gift h1,
+.closing h2{
+
+font-size:44px;
+
+}
+
+.gallery-grid img{
+
+height:240px;
+
+}
+
+.time-box{
+
+width:85px;
+height:85px;
+
+}
+
+.time-box span{
+
+font-size:28px;
+
+}
+
+.closing h1{
+
+font-size:48px;
+
+}
+
+.bottom-nav{
+
+width:95%;
+
+}
+
+}
